@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vino Bimo Allfisyahr | Full-Stack Developer & UI/UX</title>
+    <meta name="description"
+        content="Portofolio Profesional Vino Bimo Allfisyahr. Spesialis Web Development, UI/UX Design, dan Solusi Digital Modern.">
+    <meta name="theme-color" content="#9f55ff">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="loading">
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <canvas id="gradient-canvas"></canvas>
+
+    <header class="header">
+        <div class="container">
+            <div class="logo"><a href="#hero">VBA.</a></div>
+            <nav class="main-nav" id="main-nav">
+                <ul>
+                    <li><a href="#beranda" class="active-link">Beranda</a></li>
+                    <li><a href="#about">Tentang</a></li>
+                    <li><a href="#services">Layanan</a></li>
+                    <li><a href="#skills">Keahlian</a></li>
+                    <li><a href="#portfolio">Karya</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button id="themeBtn" aria-pressed="false" title="Ganti tema"
+                    class="magnetic theme-toggle-btn">🌓</button>
+                <button class="hamburger-btn" id="hamburger-btn" aria-label="Menu">
+                    <span class="hamburger-bar"></span>
+                    <span class="hamburger-bar"></span>
+                    <span class="hamburger-bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section id="hero" class="section">
+            <div class="container">
+                <div class="hero-content reveal">
+                    <h1>Mewujudkan Ide Digital <br><span>Vino Bimo A.</span></h1>
+                    <p>Saya seorang <span id="typed-job"></span> yang berfokus pada performa, estetika, dan pengalaman
+                        pengguna.</p>
+                    <div class="hero-btns">
+                        <a href="#portfolio" class="cta-button magnetic">Lihat Proyek</a>
+                        <a href="#contact" class="cta-button outline magnetic"
+                            style="margin-left: 1rem; background: transparent; border: 2px solid var(--primary-color);">Hubungi
+                            Saya</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container grid grid-cols-2 about-content">
+                <div class="about-image reveal">
+                    <img src="https://via.placeholder.com/400x400/2a2a35/ffffff?text=Foto+Vino"
+                        alt="Vino Bimo Allfisyahr" data-parallax>
+                </div>
+                <div class="about-text reveal">
+                    <div class="section-title" style="text-align: left; margin-bottom: 2rem;">
+                        <h2><span class="animate-title">Di Balik Kode</span></h2>
+                    </div>
+                    <p class="animate-p">Saya adalah pengembang perangkat lunak yang berbasis di Indonesia dengan hasrat
+                        mendalam pada teknologi web modern. Bagi saya, coding bukan sekadar menulis baris perintah,
+                        tetapi seni memecahkan masalah kompleks menjadi antarmuka yang sederhana dan elegan.</p>
+                    <br>
+                    <p class="animate-p">Dengan latar belakang teknis yang kuat dan mata desain yang tajam, saya
+                        menjembatani kesenjangan antara fungsi backend yang kokoh dan tampilan frontend yang memukau.
+                    </p>
+
+                    <div class="about-stats" style="margin-top: 3rem; display: flex; gap: 3rem;">
+                        <div>
+                            <h3 style="font-size: 3rem; color: var(--glow-color);">5+</h3>
+                            <span style="color: var(--text-muted);">Tahun Pengalaman</span>
+                        </div>
+                        <div>
+                            <h3 style="font-size: 3rem; color: var(--glow-color);">40+</h3>
+                            <span style="color: var(--text-muted);">Proyek Sukses</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="section">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2><span class="animate-title">Lingkup Layanan</span></h2>
+                    <p>Solusi komprehensif untuk kebutuhan transformasi digital bisnis Anda.</p>
+                </div>
+                <div class="grid grid-cols-3 reveal-stagger">
+                    <div class="service-card magnetic">
+                        <div class="card-sheen"></div>
+                        <i class="fas fa-laptop-code service-icon"></i>
+                        <h3>Full-Stack Development</h3>
+                        <p>Pembuatan aplikasi web end-to-end yang skalabel menggunakan MERN Stack, Laravel, atau
+                            Next.js.</p>
+                    </div>
+                    <div class="service-card magnetic">
+                        <div class="card-sheen"></div>
+                        <i class="fas fa-paint-brush service-icon"></i>
+                        <h3>UI/UX Design</h3>
+                        <p>Perancangan antarmuka pengguna yang estetis dengan fokus pada User Journey yang intuitif di
+                            Figma.</p>
+                    </div>
+                    <div class="service-card magnetic">
+                        <div class="card-sheen"></div>
+                        <i class="fas fa-server service-icon"></i>
+                        <h3>API & Backend System</h3>
+                        <p>Arsitektur server yang aman, manajemen database, dan integrasi API pihak ketiga yang efisien.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="work-process" class="section">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2><span class="animate-title">Alur Kerja</span></h2>
+                    <p>Metodologi terstruktur untuk menjamin kualitas dan ketepatan waktu.</p>
+                </div>
+                <div class="process-timeline reveal-stagger">
+                    <div class="process-step">
+                        <div class="process-icon"><i class="fas fa-comments"></i></div>
+                        <h3>1. Discovery</h3>
+                        <p>Diskusi mendalam untuk memahami visi, kebutuhan, dan target pasar Anda.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-icon"><i class="fas fa-pencil-ruler"></i></div>
+                        <h3>2. Blueprint</h3>
+                        <p>Pembuatan wireframe, sitemap, dan prototipe desain visual.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-icon"><i class="fas fa-code"></i></div>
+                        <h3>3. Development</h3>
+                        <p>Eksekusi kode bersih (Clean Code) dengan sprint review berkala.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-icon"><i class="fas fa-rocket"></i></div>
+                        <h3>4. Launch</h3>
+                        <p>Deployment ke server produksi, optimasi SEO, dan serah terima.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2><span class="animate-title">Arsenak Teknologi</span></h2>
+                    <p>Alat dan bahasa pemrograman yang saya kuasai untuk membangun produk digital.</p>
+                </div>
+                <div class="skills-grid reveal-stagger">
+                    <div class="skill-item">
+                        <div class="skill-item-icon">
+                            <i class="fab fa-html5"></i>
+                            <div class="skill-info">
+                                <p>HTML5 & CSS3</p>
+                                <p class="skill-percentage">98%</p>
+                            </div>
+                        </div>
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress" data-width="98%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-item-icon">
+                            <i class="fab fa-js"></i>
+                            <div class="skill-info">
+                                <p>JavaScript (ES6+)</p>
+                                <p class="skill-percentage">95%</p>
+                            </div>
+                        </div>
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress" data-width="95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-item-icon">
+                            <i class="fab fa-react"></i>
+                            <div class="skill-info">
+                                <p>React & Next.js</p>
+                                <p class="skill-percentage">92%</p>
+                            </div>
+                        </div>
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress" data-width="92%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-item-icon">
+                            <i class="fab fa-node"></i>
+                            <div class="skill-info">
+                                <p>Node.js & Express</p>
+                                <p class="skill-percentage">88%</p>
+                            </div>
+                        </div>
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress" data-width="88%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-item-icon">
+                            <i class="fab fa-laravel"></i>
+                            <div class="skill-info">
+                                <p>Laravel / PHP</p>
+                                <p class="skill-percentage">90%</p>
+                            </div>
+                        </div>
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress" data-width="90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-item-icon">
+                            <i class="fas fa-database"></i>
+                            <div class="skill-info">
+                                <p>MySQL & MongoDB</p>
+                                <p class="skill-percentage">85%</p>
+                            </div>
+                        </div>
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress" data-width="85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-item-icon">
+                            <i class="fab fa-git-alt"></i>
+                            <div class="skill-info">
+                                <p>Git & DevOps</p>
+                                <p class="skill-percentage">80%</p>
+                            </div>
+                        </div>
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress" data-width="80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-item-icon">
+                            <i class="fab fa-figma"></i>
+                            <div class="skill-info">
+                                <p>Figma UI/UX</p>
+                                <p class="skill-percentage">90%</p>
+                            </div>
+                        </div>
+                        <div class="skill-progress-bar">
+                            <div class="skill-progress" data-width="90%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="section">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2><span class="animate-title">Karya Pilihan</span></h2>
+                    <p>Kombinasi antara inovasi teknologi dan kebutuhan bisnis.</p>
+                </div>
+
+                <div class="portfolio-filters reveal">
+                    <button class="filter-btn active" data-filter="all">Semua</button>
+                    <button class="filter-btn" data-filter="web">Web App</button>
+                    <button class="filter-btn" data-filter="mobile">Mobile / UI</button>
+                    <button class="filter-btn" data-filter="corp">Corporate</button>
+                </div>
+
+                <div class="grid grid-cols-3 portfolio-grid reveal-stagger">
+                    <div class="project-card" data-category="web corp">
+                        <div class="card-sheen"></div>
+                        <div class="project-image-wrapper">
+                            <img src="https://via.placeholder.com/600x400/0d6efd/ffffff?text=E-Commerce+Pro"
+                                alt="E-Commerce Project">
+                        </div>
+                        <div class="project-info">
+                            <h3>Nexus E-Commerce</h3>
+                            <p>Platform belanja online dengan integrasi Payment Gateway Midtrans dan manajemen stok
+                                real-time.</p>
+                            <a href="#" class="project-link" role="button" data-modal-trigger="project-1">Detail Project
+                                &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="web">
+                        <div class="card-sheen"></div>
+                        <div class="project-image-wrapper">
+                            <img src="https://via.placeholder.com/600x400/5b21b6/ffffff?text=SaaS+Dashboard"
+                                alt="SaaS Dashboard">
+                        </div>
+                        <div class="project-info">
+                            <h3>FinTech Dashboard</h3>
+                            <p>Sistem manajemen keuangan untuk B2B dengan visualisasi data interaktif menggunakan D3.js.
+                            </p>
+                            <a href="#" class="project-link" role="button" data-modal-trigger="project-2">Detail Project
+                                &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="mobile">
+                        <div class="card-sheen"></div>
+                        <div class="project-image-wrapper">
+                            <img src="https://via.placeholder.com/600x400/10b981/ffffff?text=Travel+App+UI"
+                                alt="Travel App">
+                        </div>
+                        <div class="project-info">
+                            <h3>Wanderlust App UI</h3>
+                            <p>Desain UI/UX aplikasi travel booking dengan fokus pada kemudahan navigasi dan estetika
+                                modern.</p>
+                            <a href="#" class="project-link" role="button" data-modal-trigger="project-3">Detail Project
+                                &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="corp web">
+                        <div class="card-sheen"></div>
+                        <div class="project-image-wrapper">
+                            <img src="https://via.placeholder.com/600x400/f59e0b/ffffff?text=Company+Profile"
+                                alt="Company Profile">
+                        </div>
+                        <div class="project-info">
+                            <h3>Energi Corp Profile</h3>
+                            <p>Website profil perusahaan energi terbarukan dengan animasi scroll interaktif dan SEO
+                                optimal.</p>
+                            <a href="#" class="project-link" role="button" data-modal-trigger="project-4">Detail Project
+                                &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="web mobile">
+                        <div class="card-sheen"></div>
+                        <div class="project-image-wrapper">
+                            <img src="https://via.placeholder.com/600x400/ec4899/ffffff?text=Health+Care+Sys"
+                                alt="Health System">
+                        </div>
+                        <div class="project-info">
+                            <h3>MediCare System</h3>
+                            <p>Sistem pendaftaran pasien dan rekam medis elektronik berbasis web yang aman dan
+                                responsif.</p>
+                            <a href="#" class="project-link" role="button" data-modal-trigger="project-5">Detail Project
+                                &rarr;</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="mobile">
+                        <div class="card-sheen"></div>
+                        <div class="project-image-wrapper">
+                            <img src="https://via.placeholder.com/600x400/6366f1/ffffff?text=Smart+Home+IoT"
+                                alt="Smart Home App">
+                        </div>
+                        <div class="project-info">
+                            <h3>Smart Home Controller</h3>
+                            <p>Aplikasi kontrol IoT untuk rumah pintar. Mengatur lampu, suhu, dan keamanan dari satu
+                                genggaman.</p>
+                            <a href="#" class="project-link" role="button" data-modal-trigger="project-6">Detail Project
+                                &rarr;</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="achievements" class="section">
+            <div class="container">
+                <div class="grid grid-cols-3 reveal-stagger">
+                    <div class="achievement-item">
+                        <i class="fas fa-check-circle achievement-icon"></i>
+                        <div class="counter-number" data-goal="42">0</div>
+                        <p>Proyek Selesai</p>
+                    </div>
+                    <div class="achievement-item">
+                        <i class="fas fa-users achievement-icon"></i>
+                        <div class="counter-number" data-goal="18">0</div>
+                        <p>Klien Puas</p>
+                    </div>
+                    <div class="achievement-item">
+                        <i class="fas fa-code-branch achievement-icon"></i>
+                        <div class="counter-number" data-goal="15000">0</div>
+                        <p>Baris Kode</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2><span class="animate-title">Mulai Kolaborasi</span></h2>
+                    <p>Punya ide menarik? Mari diskusikan bagaimana saya bisa membantu mewujudkannya.</p>
+                </div>
+                <div class="contact-content reveal">
+                    <form id="contact-form" class="contact-form" action="https://formspree.io/f/xldppqlk" method="POST"
+                        novalidate>
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder=" " required>
+                            <label for="name">Nama Lengkap</label>
+                            <span class="form-error-message">Wajib diisi</span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder=" " required>
+                            <label for="email">Alamat Email</label>
+                            <span class="form-error-message">Email tidak valid</span>
+                        </div>
+                        <div class="form-group form-group-full">
+                            <textarea id="message" name="message" rows="5" placeholder=" " required></textarea>
+                            <label for="message">Detail Proyek / Pesan</label>
+                            <span class="form-error-message">Pesan minimal 10 karakter</span>
+                        </div>
+                        <div class="form-group-full form-submit-group">
+                            <button type="submit" class="cta-button magnetic" style="width: 100%;">Kirim Pesan</button>
+                            <p class="form-status-message"></p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h4>Vino Bimo Allfisyahr</h4>
+                    <p>Membangun masa depan digital dengan kode berkualitas dan desain berpusat pada pengguna.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigasi</h4>
+                    <ul>
+                        <li><a href="#about">Tentang</a></li>
+                        <li><a href="#portfolio">Portofolio</a></li>
+                        <li><a href="#contact">Hubungi Saya</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Sosial Media</h4>
+                    <div class="social-links">
+                        <a href="#" class="magnetic" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="magnetic" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" class="magnetic" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Vino Bimo Allfisyahr. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#hero" class="back-to-top-btn" aria-label="Ke atas">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <div id="project-detail-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close-btn" aria-label="Tutup"><i class="fas fa-times"></i></button>
+            <div class="modal-body">
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/gradient-animator@1.1.2/dist/GradientAnimator.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
